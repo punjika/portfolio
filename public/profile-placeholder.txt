@@ -1,0 +1,7 @@
+Place your profile image here as "profile.jpg".
+
+- Recommended size: 512x512 or 1024x1024
+- Formats supported: .jpg, .png
+- File path should be: /public/profile.jpg
+
+After adding, the image will show above the About Me section on the Home page.

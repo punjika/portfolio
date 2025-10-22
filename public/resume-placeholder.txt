@@ -1,0 +1,10 @@
+RESUME PLACEHOLDER
+
+Please replace this file with your actual resume PDF.
+
+To add your resume:
+1. Save your resume as "resume.pdf"
+2. Place it in the /public folder
+3. The VIEW RESUME button in the header will automatically link to it
+
+The button is configured to open: /resume.pdf
